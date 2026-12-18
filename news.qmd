@@ -66,13 +66,19 @@ listing:
 
 <!-- - 2026/06/29 - 07/03: Lecturer at the [CISM](https://cism.it) courses on "Mechanics of the Deep Lung", Udine, Italy. -->
 
-- 2026/09: Seminar at the [∂'Alembert Institute (Sorbonne Université/CNRS)](http://www.dalembert.upmc.fr), Paris, France.
+<!-- - 2026/09: Seminar at the [∂'Alembert Institute (Sorbonne Université/CNRS)](http://www.dalembert.upmc.fr), Paris, France. -->
 
-- 2026/09/15-17: [Chest MRI Advanced School](https://v-lf-spiro3d.eu/advanced-school), Aberdeen, Scotland.
+<!-- - 2026/09/15-17: [Chest MRI Advanced School](https://v-lf-spiro3d.eu/advanced-school), Aberdeen, Scotland. -->
 
-- 2026/10/26-29: Oral presentation at the [13th PhotoMechanics conference](https://pm26.sciencesconf.org), Paris, France.
+<!-- - 2026/10/26-29: Oral presentation at the [13th PhotoMechanics conference](https://pm26.sciencesconf.org), Paris, France. -->
 
-- 2026/11/17-18: Plenary presentation at the [2026 NAFEMS France Conference](https://www.nafems.org/events/nafems/2026/nafems-france-conference), Senlis, France.
+<!-- - 2026/11/17-18: Plenary presentation at the [2026 NAFEMS France Conference](https://www.nafems.org/events/nafems/2026/nafems-france-conference), Senlis, France. -->
+
+- 2027/06/21-23: Mini-symposium (co-organized w/ Daniel Hurtado) on "Computational and Mathematical Pulmonology" and oral presentation at the [10th International Conference on Computational and Mathematical Biomedical Engineering (CMBE 2027)](https://compbiomed.net/CMBE/cmbe2027), Groningen, The Netherlands.
+
+- 2027/09/01-03: Mini-symposium (co-organized w/ Daniel Hurtado & Claire Bruna-Rosso) on "Modeling the respiratory system: current trends and clinical opportunities" at the [XII International Conference on Computational Bioengineering (ICCB 2027)](https://iccb2027.org), Lyon, France.
+
+- 2027/11/09-12: Mini-symposium (co-organized w/ Karl A. Kalina, Dominik K. Klein, Oliver Weeger, Miguel A. Bessa, Nikolaos Bouklas, Clément Jailin, Robin Bouclier, Emmanuel Baranger, Ludovic Chamoin, Laura De Lorenzis, Jan Fuhg, Kevin Linka & Markus Kästner) on "Data-Driven Constitutive Modeling: Methods and Applications" at the [2nd ECCOMAS Conference on Artificial Intelligence and Computational Methods in Applied Science (AICOMAS 2027)](https://aicomas2027.org), Athens, Greece.
 
 ### Past
 
